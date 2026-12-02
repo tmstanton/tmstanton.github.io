@@ -2,7 +2,7 @@
   event: "University of Bath Astrophysics Seminars"
   location: "Bath, UK"
   year: 2027
-  date: Feb
+  date: Mar
   type: invited
 
 - title: "Understanding the Chemical Enrichment of the Early Universe"
@@ -12,7 +12,7 @@
   date: Feb
   type: invited
 
-- title: "Understanding the Chemical Enrichment of the Early Universe"
+- title: "A Chemical Perspective on Galaxy Evolution in the JWST Era"
   event: "Revealing Galaxies’ Chemical Evolution with JWST: From the Milky Way to Distant Galaxies"
   location: "Royal Astronomical Society, London, UK"
   year: 2026
@@ -53,6 +53,14 @@
   year: 2026
   date: Jan
   type: invited
+
+- title: "Beyond Solar: Connecting Chemical Abundances and Nebular Emission in High-Redshift Galaxies"
+  event: "DEX XXIII: Decades of EXtragalactic Workshop 2027"
+  location: "Lancaster, UK"
+  year: 2027
+  date: Jan
+  type: contributed
+
 
 - title: "JWST/EXCELS: Understanding the Chemical Enrichment of the Early Universe"
   event: "The Metal-Poor Frontier: Understanding Low-Metallicity Stars and Galaxies Across Cosmic Time 2026"
