@@ -41,6 +41,7 @@ Below I list my recent (and upcoming) invited and contributed conference present
 
 {% assign invited = site.data.talks | where: "type", "invited" %}
 {% assign contributed = site.data.talks | where_exp: "t", "t.type != 'invited'" %}
+{% assign contributed = site.data.talks | where_exp: "t", "t.type != 'invited' and t.type != 'outreach'" %}
 
 {% if invited.size > 0 %}
 <div class="section-card" markdown="0">
@@ -53,6 +54,15 @@ Below I list my recent (and upcoming) invited and contributed conference present
 <div class="section-card" markdown="0">
 <h2>Contributed Talks</h2>
 {% for talk in contributed %}{% include talk.html talk=talk %}{% endfor %}
+</div>
+{% endif %}
+
+{% if outreach.size > 0 %}
+<div class="section-card" markdown="0">
+<h2>Outreach Talks</h2>
+{% for talk in outreach %}
+{% include talk.html talk=talk %}
+{% endfor %}
 </div>
 {% endif %}
 
