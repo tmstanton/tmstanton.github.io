@@ -40,8 +40,8 @@ Below I list my recent (and upcoming) invited and contributed conference present
 </div>
 
 {% assign invited = site.data.talks | where: "type", "invited" %}
-{% assign contributed = site.data.talks | where_exp: "t", "t.type != 'invited'" %}
-{% assign contributed = site.data.talks | where_exp: "t", "t.type != 'invited' and t.type != 'outreach'" %}
+{% assign contributed = site.data.talks | where: "type", "contributed" %}
+{% assign outreach = site.data.talks | where: "type", "outreach" %}
 
 {% if invited.size > 0 %}
 <div class="section-card" markdown="0">
